@@ -1,0 +1,22 @@
+{
+  "name": "tekhyat-n11-clone",
+  "version": "1.0.0",
+  "description": "Extensible 3D Algerian highway driving game inspired by Tekhyat N11 with Google Maps Wilaya expansion",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": ["tekhyat", "threejs", "driving", "algeria", "google-maps"],
+  "license": "MIT",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
